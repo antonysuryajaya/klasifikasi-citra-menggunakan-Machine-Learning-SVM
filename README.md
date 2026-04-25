@@ -1,1 +1,0 @@
-# klasifikasi-citra-menggunakan-Machine-Learning-SVM
